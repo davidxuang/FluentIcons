@@ -115,6 +115,11 @@
     "on",
     "loud"
   ],
+  "AlertSettings": [
+    "notification",
+    "alert",
+    "settings"
+  ],
   "AlertSnooze": [
     "bell",
     "alarm",
@@ -1000,6 +1005,11 @@
     "synchronize",
     "dismiss"
   ],
+  "ArrowSyncHorizontalDismiss": [
+    "sync",
+    "cancel",
+    "dismiss"
+  ],
   "ArrowSyncOff": [
     "arrow",
     "direction",
@@ -1501,6 +1511,16 @@
     "contacts",
     "rolodex"
   ],
+  "BookContactsArrowDown": [
+    "contacts",
+    "address book",
+    "download"
+  ],
+  "BookContactsPeople": [
+    "contacts",
+    "address book",
+    "people"
+  ],
   "BookDatabase": [
     "read",
     "formulas",
@@ -1546,6 +1566,11 @@
     "read",
     "knowledge",
     "record"
+  ],
+  "BookOpenText": [
+    "book",
+    "reading",
+    "text"
   ],
   "BookPulse": [
     "Read",
@@ -2228,6 +2253,11 @@
     "date",
     "planning"
   ],
+  "CalendarPeople": [
+    "calendar",
+    "people",
+    "meeting"
+  ],
   "CalendarPerson": [
     "time",
     "date",
@@ -2257,6 +2287,11 @@
   "CalendarReply": [
     "time",
     "date",
+    "planning"
+  ],
+  "CalendarSchedule": [
+    "calendar",
+    "schedule",
     "planning"
   ],
   "CalendarSearch": [
@@ -2310,9 +2345,19 @@
     "date",
     "planning"
   ],
+  "CalendarTwoDots": [
+    "calendar",
+    "date",
+    "planning"
+  ],
   "CalendarVideo": [
     "time",
     "date",
+    "planning"
+  ],
+  "CalendarWeek": [
+    "calendar",
+    "week",
     "planning"
   ],
   "CalendarWeekNumbers": [
@@ -2345,6 +2390,11 @@
   "CallChevronDown": [
     "handset",
     "audio"
+  ],
+  "CallChevronDownCircle": [
+    "call",
+    "phone",
+    "options"
   ],
   "CallConnecting": [
     "handset",
@@ -2835,6 +2885,11 @@
     "approval",
     "selected"
   ],
+  "CheckmarkTextBullet": [
+    "checklist",
+    "text",
+    "list"
+  ],
   "CheckmarkUnderlineCircle": [
     "approval",
     "selected"
@@ -2995,6 +3050,11 @@
   ],
   "CircleLine": [
     "round"
+  ],
+  "CircleMultipleConcentricDashes": [
+    "circle",
+    "concentric",
+    "dashes"
   ],
   "CircleMultipleSubtractCheckmark": [
     "checkmark",
@@ -3166,6 +3226,11 @@
     "copy",
     "memory",
     "analog"
+  ],
+  "ClipboardPeople": [
+    "clipboard",
+    "people",
+    "collaboration"
   ],
   "ClipboardPulse": [
     "copy",
@@ -4549,6 +4614,12 @@
     "audio",
     "device"
   ],
+  "DeviceEqChevronDown": [
+    "device",
+    "equalizer",
+    "audio",
+    "options"
+  ],
   "DeviceMeetingRoom": [
     "office",
     "remote",
@@ -4661,6 +4732,11 @@
     "different",
     "unique",
     "special"
+  ],
+  "DividerHorizontalText": [
+    "divider",
+    "text",
+    "separator"
   ],
   "DividerShort": [
     "spacer",
@@ -4855,6 +4931,11 @@
     "file",
     "analog",
     "vertical"
+  ],
+  "DocumentCode": [
+    "document",
+    "code",
+    "coding"
   ],
   "DocumentContract": [
     "document",
@@ -5177,6 +5258,11 @@
     "analog",
     "vertical"
   ],
+  "DocumentMarkdown": [
+    "document",
+    "markdown",
+    "text"
+  ],
   "DocumentMention": [
     "paper",
     "work",
@@ -5240,6 +5326,11 @@
     "file",
     "analog",
     "horizontal"
+  ],
+  "DocumentOnePageArrowDown": [
+    "document",
+    "page",
+    "download"
   ],
   "DocumentOnePageBeaker": [
     "paper",
@@ -5603,6 +5694,11 @@
     "analog",
     "horizontal"
   ],
+  "DocumentTheme": [
+    "document",
+    "theme",
+    "appearance"
+  ],
   "DocumentToolbox": [
     "paper",
     "work",
@@ -5663,6 +5759,11 @@
     "join",
     "enter",
     "analog"
+  ],
+  "DoorSearch": [
+    "door",
+    "entrance",
+    "search"
   ],
   "DoorTag": [
     "hotel",
@@ -6548,9 +6649,25 @@
     "multiple",
     "folders"
   ],
+  "FolderMultipleCheckmark": [
+    "folder",
+    "multiple",
+    "checkmark"
+  ],
   "FolderOpen": [
     "analog",
     "collection"
+  ],
+  "FolderOpenArrowRight": [
+    "folder",
+    "open",
+    "navigation"
+  ],
+  "FolderOpenPeople": [
+    "folder",
+    "open",
+    "people",
+    "sharing"
   ],
   "FolderOpenVertical": [
     "analog",
@@ -6583,6 +6700,11 @@
   "FolderSync": [
     "analog",
     "collection"
+  ],
+  "FolderWarning": [
+    "folder",
+    "warning",
+    "alert"
   ],
   "FolderZip": [
     "analog",
@@ -7543,6 +7665,11 @@
     "snapshot",
     "content",
     "duplicate"
+  ],
+  "ImageDesktop": [
+    "image",
+    "desktop",
+    "picture"
   ],
   "ImageEdit": [
     "photo",
@@ -9513,6 +9640,11 @@
     "reminder",
     "pencil"
   ],
+  "NotePeople": [
+    "note",
+    "people",
+    "collaboration"
+  ],
   "NotePin": [
     "sticky note",
     "sketch",
@@ -9566,6 +9698,11 @@
     "journal",
     "diary",
     "pad"
+  ],
+  "NotebookPeople": [
+    "notebook",
+    "people",
+    "collaboration"
   ],
   "NotebookQuestionMark": [
     "reminder",
@@ -9715,6 +9852,11 @@
     "start",
     "external",
     "link"
+  ],
+  "OpenDialog": [
+    "open",
+    "dialog",
+    "window"
   ],
   "OpenFolder": [
     "new",
@@ -9991,6 +10133,11 @@
     "sidebar",
     "modal",
     "elevate"
+  ],
+  "PanelSquareRightText": [
+    "panel",
+    "right",
+    "text"
   ],
   "PanelTopContract": [
     "pane",
@@ -12013,6 +12160,17 @@
     "travel",
     "track"
   ],
+  "RectanglePortraitSlash": [
+    "rectangle",
+    "portrait",
+    "slash"
+  ],
+  "RectanglePortraitSlashMultiple": [
+    "rectangle",
+    "portrait",
+    "slash",
+    "multiple"
+  ],
   "Recycle": [
     "earth",
     "globe",
@@ -12194,6 +12352,18 @@
     "signal",
     "strength",
     "connection"
+  ],
+  "RowThreeFocusBottomPerson": [
+    "layout",
+    "rows",
+    "bottom",
+    "person"
+  ],
+  "RowThreeFocusTopPerson": [
+    "layout",
+    "rows",
+    "top",
+    "person"
   ],
   "RowTriple": [
     "column",
@@ -12699,6 +12869,11 @@
     "collection",
     "multiple"
   ],
+  "ShapesBrush": [
+    "shapes",
+    "brush",
+    "format"
+  ],
   "Share": [
     "arrow",
     "square",
@@ -12799,6 +12974,11 @@
     "new",
     "plus"
   ],
+  "ShieldArrowRight": [
+    "shield",
+    "security",
+    "navigation"
+  ],
   "ShieldBadge": [
     "security",
     "protection",
@@ -12861,6 +13041,11 @@
     "protection",
     "safety",
     "question mark"
+  ],
+  "ShieldSettings": [
+    "shield",
+    "security",
+    "settings"
   ],
   "ShieldTask": [
     "security",
@@ -13591,6 +13776,12 @@
     "analog",
     "arrow repeat all"
   ],
+  "SquareWidthHeight": [
+    "square",
+    "width",
+    "height",
+    "dimensions"
+  ],
   "SquaresNested": [
     "scale",
     "zoom",
@@ -14187,6 +14378,11 @@
     "column",
     "information",
     "chart"
+  ],
+  "TableColumnAdd": [
+    "table",
+    "column",
+    "add"
   ],
   "TableColumnTopBottom": [
     "cell",
@@ -15509,6 +15705,11 @@
     "create",
     "letter"
   ],
+  "TextDropCap": [
+    "text",
+    "drop cap",
+    "format"
+  ],
   "TextEditStyle": [
     "type",
     "text",
@@ -15948,6 +16149,11 @@
     "edit",
     "create"
   ],
+  "TextPlain": [
+    "text",
+    "plain",
+    "format"
+  ],
   "TextPositionBehind": [
     "type",
     "text",
@@ -16088,6 +16294,16 @@
     "typography",
     "edit",
     "create"
+  ],
+  "TextReplace": [
+    "text",
+    "replace",
+    "editing"
+  ],
+  "TextRich": [
+    "text",
+    "rich",
+    "format"
   ],
   "TextSortAscending": [
     "type",
@@ -17024,6 +17240,11 @@
     "capture",
     "chat"
   ],
+  "VideoChevronDown": [
+    "video",
+    "options",
+    "chevron"
+  ],
   "VideoClip": [
     "video",
     "film",
@@ -17891,6 +18112,11 @@
     "window",
     "UI"
   ],
+  "WindowArrowUpRight": [
+    "window",
+    "open",
+    "external"
+  ],
   "WindowBulletList": [
     "rectangle",
     "shape",
@@ -18036,6 +18262,11 @@
     "app",
     "window",
     "UI"
+  ],
+  "WindowRectanglePortrait": [
+    "window",
+    "rectangle",
+    "portrait"
   ],
   "WindowSettings": [
     "rectangle",
