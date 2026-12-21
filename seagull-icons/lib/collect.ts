@@ -183,7 +183,7 @@ export default function fun(
 
     // overriding size16 icons
     if (
-      spec.name_glyph.match(/^(?:planet$|presence_|spatula_spoon$|text_whole_word$)/) &&
+      spec.name_glyph.match(/^(?:alert_settings$|autopilot_face$|planet$|presence_|spatula_spoon$|text_replace$|text_whole_word$)/) &&
       spec.size === 16
     ) {
       dest_files.push(
