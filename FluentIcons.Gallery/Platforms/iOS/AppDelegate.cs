@@ -1,6 +1,6 @@
 using Avalonia;
 using Avalonia.iOS;
-using Fonts.Avalonia.JetBrainsMono;
+using Fonts.Avalonia.CascadiaCode;
 using Foundation;
 using UIKit;
 
@@ -15,7 +15,7 @@ public partial class AppDelegate : AvaloniaAppDelegate<App>
     protected override AppBuilder CustomizeAppBuilder(AppBuilder builder)
         => base.CustomizeAppBuilder(builder)
             .WithInterFont()
-            .WithJetBrainsMonoFont();
+            .WithCascadiaCodeFont();
 
     // This is the main entry point of the application.
     internal static void Main(string[] args)

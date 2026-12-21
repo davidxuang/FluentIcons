@@ -2,7 +2,7 @@
 using Android.Content.PM;
 using Avalonia;
 using Avalonia.Android;
-using Fonts.Avalonia.JetBrainsMono;
+using Fonts.Avalonia.CascadiaCode;
 
 namespace FluentIcons.Gallery;
 
@@ -12,5 +12,5 @@ public class MainActivity : AvaloniaMainActivity
     protected override AppBuilder CustomizeAppBuilder(AppBuilder builder)
         => base.CustomizeAppBuilder(builder)
             .WithInterFont()
-            .WithJetBrainsMonoFont();
+            .WithCascadiaCodeFont();
 }

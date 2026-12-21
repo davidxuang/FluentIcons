@@ -1,6 +1,12 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project>
   <PropertyGroup>
-    <TargetFrameworks>net10.0;<!--net10.0-android;net10.0-ios;-->net10.0-browser</TargetFrameworks>
+    <__Sdk>Microsoft.NET.Sdk</__Sdk>
+    <__Sdk Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'browser'">Microsoft.NET.Sdk.WebAssembly</__Sdk>
+  </PropertyGroup>
+  <Import Project="Sdk.props" Sdk="$(__Sdk)" />
+
+  <PropertyGroup>
+    <TargetFrameworks>net11.0;<!--net11.0-android;net11.0-ios;-->net11.0-browser</TargetFrameworks>
     <OutputType>Exe</OutputType>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <Nullable>enable</Nullable>
@@ -11,7 +17,7 @@
 
   <PropertyGroup>
     <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
-    <AvaloniaVersion>12.1.*</AvaloniaVersion>
+    <AvaloniaVersion>12.2.*</AvaloniaVersion>
     <AvaloniaSingleProject>true</AvaloniaSingleProject>
     <ApplicationTitle>Fluent Icons Gallery</ApplicationTitle>
     <ApplicationId>dev.davidxuang.fluent-icons.gallery</ApplicationId>
@@ -19,6 +25,9 @@
 
   <PropertyGroup Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'browser'">
     <RuntimeIdentifier>browser-wasm</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <UseMonoRuntime>true</UseMonoRuntime>
+    <WasmBuildNative>true</WasmBuildNative>
     <LaunchSettingsFile>Properties\launchSettings.browser.json</LaunchSettingsFile>
   </PropertyGroup>
 
@@ -27,20 +36,20 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Avalonia" Version="$(AvaloniaVersion)" />
-    <PackageReference Include="Avalonia.Controls.ItemsRepeater" Version="12.0.*" />
-    <PackageReference Include="Avalonia.Desktop" Version="$(AvaloniaVersion)" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == ''" />
-    <PackageReference Include="Avalonia.Android" Version="$(AvaloniaVersion)" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'" />
-    <PackageReference Include="Avalonia.Browser" Version="$(AvaloniaVersion)" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'browser'" />
-    <PackageReference Include="Avalonia.iOS" Version="$(AvaloniaVersion)" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'" />
-    <PackageReference Include="Avalonia.Fonts.Inter" Version="$(AvaloniaVersion)" />
-    <PackageReference Include="AvaloniaUI.DiagnosticsSupport" Version="2.2.*">
+    <PackageReference Include="Avalonia" VersionOverride="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.Controls.ItemsRepeater" VersionOverride="12.0.*" />
+    <PackageReference Include="Avalonia.Desktop" VersionOverride="$(AvaloniaVersion)" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == ''" />
+    <PackageReference Include="Avalonia.Android" VersionOverride="$(AvaloniaVersion)" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'" />
+    <PackageReference Include="Avalonia.Browser" VersionOverride="$(AvaloniaVersion)" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'browser'" />
+    <PackageReference Include="Avalonia.iOS" VersionOverride="$(AvaloniaVersion)" Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'" />
+    <PackageReference Include="Avalonia.Fonts.Inter" VersionOverride="$(AvaloniaVersion)" />
+    <PackageReference Include="AvaloniaUI.DiagnosticsSupport" VersionOverride="2.2.*">
       <IncludeAssets Condition="'$(Configuration)' != 'Debug'">None</IncludeAssets>
       <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
     </PackageReference>
-    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.*" />
-    <PackageReference Include="FluentAvaloniaUI" Version="3.0.*" />
-    <PackageReference Include="Fonts.Avalonia.JetBrainsMono" Version="0.14.*" />
+    <PackageReference Include="CommunityToolkit.Mvvm" VersionOverride="8.4.*" />
+    <PackageReference Include="FluentAvaloniaUI" VersionOverride="3.1.*" />
+    <PackageReference Include="Fonts.Avalonia.CascadiaCode" VersionOverride="0.14.*" />
   </ItemGroup>
 
   <ItemGroup>
@@ -57,9 +66,7 @@
     <Compile Update="Controls\ShowcaseIcon.axaml.cs">
       <DependentUpon>ShowcaseIcon.axaml</DependentUpon>
     </Compile>
-    <Compile Update="Controls\ShowcaseIcon.axaml.cs">
-      <DependentUpon>ShowcaseIcon.axaml</DependentUpon>
-    </Compile>
   </ItemGroup>
 
+  <Import Project="Sdk.targets" Sdk="$(__Sdk)" />
 </Project>

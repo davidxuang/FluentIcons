@@ -1,6 +1,6 @@
 using Avalonia;
 using Avalonia.Browser;
-using Fonts.Avalonia.JetBrainsMono;
+using Fonts.Avalonia.CascadiaCode;
 using System.Runtime.Versioning;
 
 [assembly: SupportedOSPlatform("browser")]
@@ -11,7 +11,7 @@ internal sealed partial class Program
 {
     private static Task Main(string[] args) => BuildAvaloniaApp()
         .WithInterFont()
-        .WithJetBrainsMonoFont()
+        .WithCascadiaCodeFont()
         .StartBrowserAppAsync("out");
 
     public static AppBuilder BuildAvaloniaApp()

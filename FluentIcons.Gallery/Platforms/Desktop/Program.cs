@@ -1,5 +1,5 @@
 using Avalonia;
-using Fonts.Avalonia.JetBrainsMono;
+using Fonts.Avalonia.CascadiaCode;
 
 namespace FluentIcons.Gallery;
 
@@ -14,6 +14,6 @@ internal static class Program
         => AppBuilder.Configure<App>()
             .UsePlatformDetect()
             .WithInterFont()
-            .WithJetBrainsMonoFont()
+            .WithCascadiaCodeFont()
             .LogToTrace();
 }

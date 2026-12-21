@@ -324,7 +324,7 @@
 
                 <Grid.Styles>
                     <Style Selector="SelectableTextBlock">
-                        <Setter Property="FontFamily" Value="fonts:JetBrainsMono#JetBrains Mono" />
+                        <Setter Property="FontFamily" Value="fonts:CascadiaCode#Cascadia Code" />
                         <Setter Property="TextWrapping" Value="Wrap" />
                         <Setter Property="LineHeight" Value="{StaticResource BodyTextBlockLineHeight}" />
                     </Style>
@@ -661,7 +661,7 @@
                             NavigateUri="https://github.com/davidxuang/FluentIcons"
                             Theme="{DynamicResource TransparentButton}">
                             <StackPanel Orientation="Horizontal" Spacing="4">
-                                <TextBlock FontFamily="fonts:JetBrainsMono#JetBrains Mono" Text="FluentIcons" />
+                                <TextBlock FontFamily="fonts:CascadiaCode#Cascadia Code" Text="FluentIcons" />
                                 <ic:SymbolIcon FontSize="16" Symbol="Open" />
                             </StackPanel>
                         </HyperlinkButton>
