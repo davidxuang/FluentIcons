@@ -42,18 +42,18 @@ jobs:
           key: dotnet-${{ runner.os }}-${{ runner.arch }}-nuget-${{ hashFiles('**/Directory.Packages.props') }}
           path: ~/.nuget/packages
           lookup-only: true
-      - name: Cache .NET workloads
-        id: cache-dotnet-workloads
-        uses: actions/cache@v5
-        with:
-          key: dotnet-${{ runner.os }}-${{ runner.arch }}-workloads-${{ steps.vars.outputs.dotnet_workload_version }}
-          path: ${{ steps.vars.outputs.program_data }}\dotnet\workloads
-          lookup-only: ${{ steps.cache-nuget.outputs.cache-hit == 'true' }}
-      - name: Setup .NET workloads
-        if: steps.cache-nuget.outputs.cache-hit != 'true' || steps.cache-dotnet-workloads.outputs.cache-hit != 'true'
-        run: |
-          dotnet workload install android ios maccatalyst macos tvos maui wasm-tools
-          Invoke-RestMethod 'https://raw.githubusercontent.com/Samsung/Tizen.NET/main/workload/scripts/workload-install.ps1' | Invoke-Expression
+      # - name: Cache .NET workloads
+      #   id: cache-dotnet-workloads
+      #   uses: actions/cache@v5
+      #   with:
+      #     key: dotnet-${{ runner.os }}-${{ runner.arch }}-workloads-${{ steps.vars.outputs.dotnet_workload_version }}
+      #     path: ${{ steps.vars.outputs.program_data }}\dotnet\workloads
+      #     lookup-only: ${{ steps.cache-nuget.outputs.cache-hit == 'true' }}
+      # - name: Setup .NET workloads
+      #   if: steps.cache-nuget.outputs.cache-hit != 'true' || steps.cache-dotnet-workloads.outputs.cache-hit != 'true'
+      #   run: |
+      #     dotnet workload install android ios maccatalyst macos tvos maui wasm-tools --skip-manifest-update
+      #     Invoke-RestMethod 'https://raw.githubusercontent.com/Samsung/Tizen.NET/main/workload/scripts/workload-install.ps1' | Invoke-Expression
       - name: Restore NuGet packages
         if: steps.cache-nuget.outputs.cache-hit != 'true'
         run: dotnet restore ./FluentIcons.slnx
